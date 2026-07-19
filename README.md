@@ -1,6 +1,9 @@
 # Cadecraft.github.io
 
-My personal showcase website, hosted at <https://cadecraft.github.io/index.html>
+> [!IMPORTANT]
+> This repository is kept up for archival purposes; information here may no longer be up to date. My website has moved to <https://cadenlee.dev/cadecraft> and its source is available at <https://github.com/CadenLee2/personal-website>.
+
+My original personal showcase website, located at <https://cadecraft.github.io/>. This is now a redirect.
 
 ## License
 
